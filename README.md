@@ -6,12 +6,17 @@
 
 🍎 乔布斯 · 🔄 芒格 · 📈 巴菲特 · 🏯 曾国藩 · 🪷 王阳明
 
+[![Version](https://img.shields.io/github/v/tag/ming2363/think-tank?label=版本&color=blue)](CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-支持-D97757)
 ![Codex](https://img.shields.io/badge/Codex-支持-412991)
 ![Antigravity](https://img.shields.io/badge/Antigravity-支持-4285F4)
 
-[🔄 它怎么工作](#-它怎么工作) · [👥 五位顾问](#-五位顾问) · [📦 安装](#-安装) · [🚀 使用](#-使用) · [💬 效果示例](#-效果示例) · [⚠️ 说明与免责](#️-说明与免责)
+[🔄 它怎么工作](#-它怎么工作) · [👥 五位顾问](#-五位顾问) · [📦 安装](#-安装) · [🚀 使用](#-使用) · [💬 效果示例](#-效果示例) · [⚠️ 说明与免责](#️-说明与免责) · [📋 版本记录](CHANGELOG.md)
+
+<br/>
+
+<img src="assets/demo.svg" alt="think-tank 演示：输入 /think-tank 提问，先判断是重要选择并追问处境，再由五位顾问依次发言，最后给出四周行动计划" width="720"/>
 
 </div>
 
@@ -263,6 +268,9 @@ timeline
 ```
 think-tank/
 ├── 🛠️ install.sh                  # 一键安装 / 卸载
+├── 🏷️ VERSION                     # 当前版本号
+├── 📋 CHANGELOG.md                # 版本记录
+├── 🎬 assets/demo.svg             # README 顶部的动画演示
 └── 📂 skill/think-tank/
     ├── 📜 SKILL.md                # 主流程：掂量分量 → 问清处境 → 顾问发言 → 收拢
     ├── 📂 references/
@@ -285,6 +293,10 @@ think-tank/
 - 🔒 **不收集任何数据**：本仓库只包含文本文件和一个安装脚本，不联网、不收集、不上传任何数据。你和 AI 的对话如何存储和处理，取决于你使用的 AI 软件及其隐私政策。
 - 🛠️ **安装脚本**：`install.sh` 只会在你本机对应软件的 skills 目录中写入文件，旧版本会移到 `~/.think-tank-backups/`。运行前可以先阅读脚本内容。
 - ™️ **商标**：Claude Code、Codex、Antigravity 分别是其所属公司的商标或产品名称。本项目是独立的个人项目，与这些公司没有关联。
+
+## 📋 版本记录
+
+每次更新都会记录在 [CHANGELOG.md](CHANGELOG.md)，并在 [Releases](https://github.com/ming2363/think-tank/releases) 发布对应版本。查看本机仓库的版本：`./install.sh --version`。
 
 ## 🙏 致谢
 

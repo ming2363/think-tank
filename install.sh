@@ -4,12 +4,15 @@
 #   ./install.sh                 装到本机已安装的所有软件
 #   ./install.sh claude codex    只装到指定软件（claude / codex / antigravity）
 #   ./install.sh --uninstall     卸载（同样可以指定软件）
+#   ./install.sh --version       显示版本号
 # 已存在的旧版本会移到 ~/.think-tank-backups/ 下，不会直接删除。
 
 set -euo pipefail
 
 SKILL_NAME="think-tank"
-SRC_DIR="$(cd "$(dirname "$0")" && pwd)/skill/$SKILL_NAME"
+REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
+SRC_DIR="$REPO_DIR/skill/$SKILL_NAME"
+VERSION="$(tr -d '[:space:]' < "$REPO_DIR/VERSION" 2>/dev/null || echo unknown)"
 BACKUP_ROOT="$HOME/.think-tank-backups"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 
@@ -95,7 +98,8 @@ main() {
     case "$arg" in
       --uninstall) mode="uninstall" ;;
       claude|codex|antigravity) apps+=("$arg") ;;
-      -h|--help) sed -n '2,7p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+      -h|--help) sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+      -v|--version) echo "think-tank v$VERSION"; exit 0 ;;
       *) echo "未知参数：$arg（可用：claude codex antigravity --uninstall）" >&2; exit 1 ;;
     esac
   done
@@ -120,6 +124,7 @@ main() {
 
   if [ "$mode" = "install" ]; then
     echo
+    echo "已安装 think-tank v$VERSION"
     echo "调用方式：Claude Code 和 Antigravity 输入 /$SKILL_NAME，Codex 输入 \$$SKILL_NAME"
   fi
 }
