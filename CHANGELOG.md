@@ -16,6 +16,19 @@
 
 _暂无_
 
+## [1.1.1] - 2026-11-28
+
+### 🔧 变更
+
+- skill 要求以敬重的态度呈现五位人物：称呼得体，不调侃、不丑化，不用表情符号或卡通形象代指
+
+### 📝 文档
+
+- README 和动画演示图中去掉代指五位人物的表情符号，顾问表首次出现时使用完整中英文姓名
+- README 说明五位顾问的视角取自其公开流传的思想与著作，并在致谢中向五位致以敬意
+- 示例措辞调整：「最危险的死法」改为「最危险的失败方式」
+- 仓库规则新增：提到五位人物时保持敬意
+
 ## [1.1.0] - 2026-11-28
 
 ### ✨ 新增
@@ -51,7 +64,8 @@ _暂无_
 - 一键安装脚本 `install.sh`：支持 Claude Code、Codex、Antigravity，三处都设为只能手动调用；支持卸载，旧版本自动备份
 - MIT 许可证
 
-[未发布]: https://github.com/ming2363/think-tank/compare/v1.1.0...HEAD
+[未发布]: https://github.com/ming2363/think-tank/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/ming2363/think-tank/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/ming2363/think-tank/compare/v1.0.2...v1.1.0
 [1.0.2]: https://github.com/ming2363/think-tank/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/ming2363/think-tank/compare/v1.0.0...v1.0.1
