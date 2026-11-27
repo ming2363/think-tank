@@ -16,6 +16,12 @@
 
 _暂无_
 
+## [1.1.2] - 2026-11-28
+
+### 📝 文档
+
+- README 中五位人物统一使用常见简称（乔布斯、芒格、巴菲特、曾国藩、王阳明），不再写全名
+
 ## [1.1.1] - 2026-11-28
 
 ### 🔧 变更
@@ -64,7 +70,8 @@ _暂无_
 - 一键安装脚本 `install.sh`：支持 Claude Code、Codex、Antigravity，三处都设为只能手动调用；支持卸载，旧版本自动备份
 - MIT 许可证
 
-[未发布]: https://github.com/ming2363/think-tank/compare/v1.1.1...HEAD
+[未发布]: https://github.com/ming2363/think-tank/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/ming2363/think-tank/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/ming2363/think-tank/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/ming2363/think-tank/compare/v1.0.2...v1.1.0
 [1.0.2]: https://github.com/ming2363/think-tank/compare/v1.0.1...v1.0.2
