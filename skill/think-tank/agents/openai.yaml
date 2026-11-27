@@ -1,0 +1,5 @@
+interface:
+  display_name: "私人智囊团"
+  short_description: "五位顾问帮普通人推演人生中的重要选择"
+policy:
+  allow_implicit_invocation: false
